@@ -1,0 +1,9 @@
+{
+  "interface": "eth0",
+  "gateway_ip": "192.168.1.1",
+  "gateway_mac": "aa:bb:cc:dd:ee:ff",
+  "server_url": "http://127.0.0.1:8080/alerts",
+  "sensor_id": "sensor-lab-01",
+  "retry_attempts": 3,
+  "retry_delay_sec": 2
+}
